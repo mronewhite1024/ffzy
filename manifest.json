@@ -1,0 +1,17 @@
+{
+  "id": "ffzy",
+  "name": "非凡影视",
+  "version": "1.0.0",
+  "description": "非凡影视采集站源，支持分类、搜索、详情与播放。",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "ffzyapi.com",
+    "*.ffzyapi.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://www.ffzyapi.com"
+}
