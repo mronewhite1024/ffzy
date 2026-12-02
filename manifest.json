@@ -1,17 +1,18 @@
 {
-  "id": "ffzy",
-  "name": "非凡影视",
-  "version": "1.0.0",
-  "description": "非凡影视采集站源，支持分类、搜索、详情与播放。",
+  "id": "ikanbot",
+  "name": "爱看机器人",
+  "version": "1.0.5",
+  "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
   "runtime": "js",
   "api": 1,
   "adult": false,
+  "baseUrl": "https://movie.douban.com",
+  "noHostRotation": true,
   "hosts": [
-    "ffzyapi.com",
-    "*.ffzyapi.com"
+    "ikanbot.com",
+    "www.ikanbot.com",
+    "www1.ikanbot.com"
   ],
-  "capabilities": [
-    "search"
-  ],
-  "baseUrl": "https://www.ffzyapi.com"
+  "hostSuffixes": ["ikanbot.com"],
+  "capabilities": ["search"]
 }
